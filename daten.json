@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-12T18:00:00Z",
+ "aktualisiert": "2026-11-16T05:30:00Z",
  "jahre": {
   "2027": {
    "meta": {
@@ -3930,10 +3930,10 @@
   "jahre": {
    "2027": {
     "meta": {
-     "geprueft": "2026-11-12T18:00:00Z",
-     "geprueft_text": "12.11.2026",
+     "geprueft": "2026-11-16T05:30:00Z",
+     "geprueft_text": "16.11.2026",
      "aenderungen": [
-      "Gas 2027: 31 von 32 Netzbetreibern aus den offiziellen vorläufigen Preisblättern eingetragen.",
+      "Keine Preisänderungen: alle 31 hinterlegten vorläufigen Gas-Preisblätter 2027 unverändert, noch keine endgültigen Fassungen veröffentlicht.",
       "Offen: Schleswig-Holstein Netz (Website blockiert automatische Abrufe)."
      ]
     },
@@ -4052,10 +4052,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 eingetragen und gegen das offizielle Preisblatt geprüft."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4141,10 +4140,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 eingetragen und gegen das offizielle Preisblatt geprüft."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4230,10 +4228,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Gegen das offizielle Preisblatt 2027 geprüft – Werte identisch mit Ihrer Übersicht."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4325,10 +4322,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 eingetragen und gegen das offizielle Preisblatt geprüft."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4412,10 +4408,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4516,10 +4511,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4579,10 +4573,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4683,10 +4676,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4756,10 +4748,9 @@
       ],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (6 Stufen statt 5 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4843,10 +4834,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -4940,10 +4930,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (6 Stufen statt 5 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5055,10 +5044,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (7 Stufen statt 3 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5147,10 +5135,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5234,10 +5221,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5326,10 +5312,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5413,10 +5398,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5505,10 +5489,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5589,10 +5572,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (5 Stufen statt 6 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5686,10 +5668,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5781,10 +5762,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -5855,15 +5835,14 @@
       "q_nne": "",
       "q_msb": "",
       "seite": "https://www.sh-netz.com/de/schleswig-holstein-netz/netzinformation/netzentgelte.html",
-      "stand": "offen · Prüfstand 12.11.2026",
-      "hinweis": "Das Gas-Preisblatt 2027 konnte am 12.11.2026 nicht automatisch abgerufen werden (Website nicht erreichbar, blockiert oder Preisblatt nicht auffindbar). Wird bei der nächsten Recherche erneut gesucht.",
+      "stand": "offen · Prüfstand 16.11.2026",
+      "hinweis": "Website von SH Netz (sh-netz.com) blockiert automatische Abrufe (Cloudflare, erneut geprüft am 16.11.2026). Bitte Gas-Preisblatt 2027 manuell bereitstellen.",
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Gas-Preisblatt 2027 automatisch nicht gefunden bzw. Website nicht erreichbar."
+       "datum": "16.11.2026",
+       "text": "Erneut geprüft – Website weiterhin für automatische Abrufe gesperrt."
       }
      },
      {
@@ -5955,10 +5934,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6083,10 +6061,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (8 Stufen statt 7 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6195,10 +6172,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6290,10 +6266,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6387,10 +6362,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6482,10 +6456,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (7 Stufen statt 6 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6574,10 +6547,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6664,10 +6636,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6759,10 +6730,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen (7 Stufen statt 6 laut Ihrer Liste)."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6846,10 +6816,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      },
      {
@@ -6941,10 +6910,9 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
-       "datum": "12.11.2026",
-       "text": "Werte 2027 aus dem offiziellen vorläufigen Preisblatt eingetragen."
+       "datum": "16.11.2026",
+       "text": "Geprüft, keine Änderung."
       }
      }
     ]
@@ -7072,7 +7040,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -7161,7 +7128,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -7250,7 +7216,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -7345,7 +7310,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -7432,7 +7396,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7533,7 +7496,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7593,7 +7555,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7694,7 +7655,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7764,7 +7724,6 @@
       ],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7848,7 +7807,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -7942,7 +7900,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8054,7 +8011,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8143,7 +8099,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8227,7 +8182,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8316,7 +8270,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8400,7 +8353,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8489,7 +8441,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8570,7 +8521,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8664,7 +8614,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8756,7 +8705,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -8832,7 +8780,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -8927,7 +8874,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9052,7 +8998,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9161,7 +9106,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9253,7 +9197,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9347,7 +9290,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9439,7 +9381,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9528,7 +9469,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9615,7 +9555,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9707,7 +9646,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9791,7 +9729,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -9883,7 +9820,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      }
     ]
@@ -10011,7 +9947,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -10100,7 +10035,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -10189,7 +10123,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -10284,7 +10217,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -10371,7 +10303,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10472,7 +10403,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10532,7 +10462,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10633,7 +10562,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10703,7 +10631,6 @@
       ],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10787,7 +10714,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10881,7 +10807,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -10993,7 +10918,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11082,7 +11006,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11166,7 +11089,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11255,7 +11177,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11339,7 +11260,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11428,7 +11348,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11509,7 +11428,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11603,7 +11521,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11695,7 +11612,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11771,7 +11687,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -11866,7 +11781,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -11991,7 +11905,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12100,7 +12013,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12192,7 +12104,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12286,7 +12197,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12378,7 +12288,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12467,7 +12376,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12554,7 +12462,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12646,7 +12553,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12730,7 +12636,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -12822,7 +12727,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      }
     ]
@@ -12950,7 +12854,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -13039,7 +12942,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -13128,7 +13030,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -13223,7 +13124,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -13310,7 +13210,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13411,7 +13310,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13471,7 +13369,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13572,7 +13469,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13642,7 +13538,6 @@
       ],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13726,7 +13621,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13820,7 +13714,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -13932,7 +13825,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14021,7 +13913,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14105,7 +13996,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14194,7 +14084,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14278,7 +14167,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14367,7 +14255,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14448,7 +14335,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14542,7 +14428,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14634,7 +14519,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14710,7 +14594,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": {
        "datum": "12.11.2026",
        "text": "Gas-Netzbetreiber neu aufgenommen."
@@ -14805,7 +14688,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -14930,7 +14812,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15039,7 +14920,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15131,7 +15011,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15225,7 +15104,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15317,7 +15195,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15406,7 +15283,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15493,7 +15369,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15585,7 +15460,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15669,7 +15543,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      },
      {
@@ -15761,7 +15634,6 @@
       "flags": [],
       "info": [],
       "geaendert": [],
-      "neu": true,
       "update": null
      }
     ]
