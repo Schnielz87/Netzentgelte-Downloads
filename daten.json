@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-11-16T05:30:00Z",
+ "aktualisiert": "2026-11-16T12:00:00Z",
  "jahre": {
   "2027": {
    "meta": {
-    "geprueft": "2026-11-11T14:00:00Z",
-    "geprueft_text": "11.11.2026",
+    "geprueft": "2026-11-16T12:00:00Z",
+    "geprueft_text": "16.11.2026",
     "aenderungen": [
-     "36 Netzbetreiber neu aufgenommen (12.11.2026) aus Ihrer Netzbetreiber-Liste – Werte noch ungeprüft, Abgleich mit den offiziellen Preisblättern bei der nächsten Recherche.",
-     "Keine Preisänderungen seit 22.10.2026.",
-     "Neue Fassungen: Netze BW (V1.1, 26.10.), Freudenstadt (26.10.), naturenergie (Gesamtblatt neu); Thüga mME-Blatt 2027 veröffentlicht.",
-     "Offen: Schleswig-Holstein Netz (Website blockiert Abrufe); Engen mME-Blatt 2027 fehlt noch."
+     "Wochenprüfung 16.11.2026: alle 11 bisherigen Netzbetreiber unverändert.",
+     "24 der 36 neu aufgenommenen Netzbetreiber gegen offizielle Preisblätter 2027 geprüft und mit Quellen hinterlegt.",
+     "Abweichungen zur Netzbetreiber-Liste: Energienetze Mittelrhein: GP: Liste 65,00 → Preisblatt 83,95 €; DT: Liste 15,56 → Preisblatt 12,85 € (15,56 € ist der Eintarifpreis bei halbjährlicher Ablesung); Karlsruhe: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung); Regiowerk Bodensee: GP: Liste 60,00 → Preisblatt 29,96 €; AP: Liste 9,22 → 8,05 ct; ET: Liste 8,96 → 7,48 €; DT: Liste 18,88 → 17,26 €.",
+     "Noch offen (gelb, Listenwerte ungeprüft): Bad Kissingen, Bayernwerke, E.DIS, Emden, Erfurt, Hamburg Stromnetz, Kirchzarten, Kreiswerke Main-Kinzig, Pullach, Rendsburg, Wesernetz Bremen, Westnetz; außerdem Schleswig-Holstein Netz."
     ]
    },
    "rows": [
@@ -278,48 +278,48 @@
     {
      "nr": 12,
      "bez": "Ansbach",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Ansbach GmbH",
      "gp": 25.0,
      "ap": 7.83,
      "et": 15.37,
      "dt": 30.74,
-     "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
+     "mme": 21.01,
+     "q_nne": "https://www.stwan.de/Kopfnavigation/Netze/Veroeffentlichungspflichten/Stromnetz/Netzzugang-Entgelte/Netznutzungsentgelte-vorlaeufig-2027.pdf\n(2.1 »Entgelte für die Netznutzung«, PDF-S. 3)",
+     "q_msb": "ET/DT: wie Spalte I, jährliche Messung, PDF-S. 4\nmME: https://www.stwan.de/Privatkunden/Netze/Stromnetz/Messstellenbetrieb/Messstellenbetrieb/20260930-Preisblatt-iMSB-2026-Stadtwerke-Ansbach.pdf (gültig ab 01.01.2027, S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. ET: Einrichtungszähler Eintarif, DT: Einrichtungszähler Zweitarif. mME 21,01 € netto / 25,00 € brutto (Anschlussnutzer).",
      "flags": [],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
      },
-     "seite": ""
+     "seite": "https://www.stwan.de"
     },
     {
      "nr": 13,
      "bez": "Arnstadt",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Arnstadt Netz GmbH & Co. KG",
      "gp": 69.0,
      "ap": 8.17,
      "et": 9.12,
      "dt": 15.12,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.arnstadt-netz.de/fileadmin/user_upload/Stadtwerke_Arnstadt_Netz/Elektrizitaetsnetz/Netznutzung/Netzentgelte/2026-10-12_Preisblatt_SWANKG_NN_Strom_ab_01-01-2027_vorlaeufig.pdf\n(3.1 »Preise für Netznutzung«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, 3.4 »Preise für Messstellenbetrieb«, PDF-S. 3",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 12.10.2026. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.arnstadt-netz.de"
     },
     {
      "nr": 14,
@@ -332,63 +332,72 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 15,
      "bez": "Baden-Baden",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Baden-Baden",
      "gp": 60.0,
      "ap": 10.39,
      "et": 12.0,
      "dt": 23.2,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stadtwerke-baden-baden.de/media/docs/privatkunden/strom/downloadbereich/netznutzungsentgelte/Netznutzungsentgelte_Strom_01_01_27.pdf\n(Abschnitt 2 »Zählpunkte ohne Leistungsmessung«, PDF-S. 2–3)",
+     "q_msb": "ET/DT: wie Spalte I, kME Einrichtungszähler Eintarif/Zweitarif, jährliche Ablesung, PDF-S. 5",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Vorläufig zum 15.10.2026. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stadtwerke-baden-baden.de"
     },
     {
      "nr": 16,
      "bez": "Badenova",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "badenova Netze GmbH",
      "gp": 80.0,
      "ap": 8.41,
      "et": 8.09,
      "dt": 13.74,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://a.storyblok.com/f/307935/x/a192bdfc3e/nne_strom_2027_preisblatt_vorlaufig.pdf\n(»Netznutzungsentgelt ohne registrierende Lastgangmessung (SLP)«, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, »Jahresentgelte MSB für Kunden ohne Leistungsmessung«, PDF-S. 2",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "GP/AP Haushalt/Kleingewerbe Niederspannung. ET: Eintarifzähler, DT: Mehrtarifzähler (≥2), jeweils inkl. jährlicher Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://badenovanetze.de"
     },
     {
      "nr": 17,
@@ -401,63 +410,72 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 18,
      "bez": "Berlin Stromnetz",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stromnetz Berlin GmbH",
      "gp": 33.36,
      "ap": 8.18,
      "et": 9.25,
      "dt": 17.85,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stromnetz.berlin/files/globalassets/dokumente/entgelte/zugang/entgelte-01-01-2027/voraussichtliche-nne-b-2027_20261014.pdf\n(Kap. 3.1.2 »Grundpreis-/Arbeitspreissystem«, PDF-S. 3)",
+     "q_msb": "ET/DT: wie Spalte I, »Messstellenbetrieb bei kME, Niederspannung, jährliche Ablesung«, PDF-S. 8",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 14.10.2026. ET: kME Einrichtungszähler Eintarif, DT: kME Einrichtungszähler Zweitarif. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stromnetz.berlin"
     },
     {
      "nr": 19,
      "bez": "BEW Netze",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
-     "gp": null,
-     "ap": null,
-     "et": null,
-     "dt": null,
+     "firma": "BEW Netze GmbH",
+     "gp": 127.75,
+     "ap": 5.9,
+     "et": 9.6,
+     "dt": 18.0,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen. In der Liste waren keine Werte eingetragen.",
-     "flags": [],
+     "q_nne": "https://www.bew-netze.de/fileadmin/user_upload/vorl._Preisblaetter_Strom_2027_BEW_Netze.pdf\n(»Gewerbe und Haushalt«, Entnahmeebene Niederspannung, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, »Entgelte für den Messstellenbetrieb inkl. Messung«, PDF-S. 3",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. GP 127,75 € / AP 5,90 ct netto (brutto 152,02 € / 7,02 ct). ET: Wechsel-/Drehstrom-Eintarifzähler 9,60 €, DT: Drehstrom-Mehrtarifzähler 18,00 € (Schaltuhr ggf. +6,00 €). mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.bew-netze.de"
     },
     {
      "nr": 20,
@@ -470,15 +488,22 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -493,86 +518,95 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 22,
      "bez": "Emmendingen",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Emmendingen GmbH",
      "gp": 65.0,
      "ap": 9.14,
      "et": 15.5,
      "dt": 18.0,
-     "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
+     "mme": 21.01,
+     "q_nne": "https://netz.swe-emmendingen.de/download/preise-und-regelungen-fuer-die-nutzung-von-stromnetzen-der-stadtwerke-emmendingen-gmbh-gueltig-ab-01-01-2026/ (Datei 20261026_Vorlaeufige-Netzentgelte-Strom-2027-SWE.pdf)\n(»Entgelte für Entnahmestellen ohne registrierende Lastgangmessung«, PDF-S. 3)",
+     "q_msb": "ET/DT: wie Spalte I, Messstellenbetrieb ohne Lastgangzählung, jährliche Messung, PDF-S. 9\nmME: https://netz.swe-emmendingen.de/download/preis-und-informationsblatt-messstellenbetrieb-2027-gueltig-ab-01-01-2027/ (gültig ab 01.01.2027, S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 26.10.2026. ET: Einrichtungszähler Eintarif, DT: Einrichtungszähler Zweitarif. mME: Blatt nennt nur brutto 25,00 € → 21,01 € netto (÷ 1,19).",
      "flags": [],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
      },
-     "seite": ""
+     "seite": "https://netz.swe-emmendingen.de"
     },
     {
      "nr": 23,
      "bez": "Energienetze Mittelrhein",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
-     "gp": 65.0,
+     "firma": "Energienetze Mittelrhein GmbH & Co. KG",
+     "gp": 83.95,
      "ap": 6.17,
      "et": 12.85,
-     "dt": 15.56,
+     "dt": 12.85,
      "mme": 21.01,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
+     "q_nne": "https://www.energienetze-mittelrhein.de/mediendateien/downloads/stromnetz/netzzugang-und-netzentgelte/2026-10-15-preisblatt-3-voraussichtliche-entgelte-2027-v1.pdf?cid=35a\n(Preisblatt 3 »Entnahmestellen ohne registrierende Lastgangmessung«, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, »Messstellenbetrieb einschließlich Messung«, jährliche Ablesung, PDF-S. 3\nmME: https://www.energienetze-mittelrhein.de/mediendateien/downloads/stromnetz/messstellenbetrieb/20261027-preisblatt-messstellenbetrieb-enm-v1.1-01.02.2027-final.pdf?cid=35u (S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 14.10.2026. ET und DT haben denselben Preis (»Eintarifzähler, Zweitarifzähler«, jährliche Ablesung 12,85 €); Tarifschaltung zusätzlich 10,00 €/a. mME 21,01 € netto / 25,00 € brutto (gMSB-Preisblatt gültig ab 01.02.2027, bis dahin gleicher Preis aus Blatt ab 01.05.2026). Abweichung zur Netzbetreiber-Liste: GP: Liste 65,00 → Preisblatt 83,95 €; DT: Liste 15,56 → Preisblatt 12,85 € (15,56 € ist der Eintarifpreis bei halbjährlicher Ablesung).",
      "flags": [],
      "info": [],
-     "geaendert": [],
-     "neu": true,
+     "geaendert": [
+      "gp",
+      "dt"
+     ],
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt geprüft. Abweichung: GP: Liste 65,00 → Preisblatt 83,95 €; DT: Liste 15,56 → Preisblatt 12,85 € (15,56 € ist der Eintarifpreis bei halbjährlicher Ablesung)."
      },
-     "seite": ""
+     "seite": "https://www.energienetze-mittelrhein.de/stromnetz/netzzugang-und-netzentgelte"
     },
     {
      "nr": 24,
      "bez": "EnTro",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Energieversorgung Trossingen GmbH (EnTro)",
      "gp": 36.0,
      "ap": 9.6,
      "et": 9.0,
      "dt": 18.0,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.swtro.de/wp-content/uploads/2026/10/2027_PB_aggregiert_StromNN-vorlaeufig-15.10.26.pdf\n(Abschnitt 2 »Preise für Kunden ohne Leistungsmessung«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, NSP-Zähler ohne Lastgangzählung, jährliche Messung, PDF-S. 4",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.swtro.de"
     },
     {
      "nr": 25,
@@ -585,86 +619,96 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 26,
      "bez": "Fellbach",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Fellbach GmbH",
      "gp": 40.0,
      "ap": 6.97,
      "et": 8.75,
      "dt": 10.25,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stadtwerke-fellbach.de/de/Kopfnavigation/Netze1/Stromnetz/Netzzugang-Entgelte/SWF-NNE-Strom-2027-Stand14.10.2026.pdf\n(»Entgelte für Entnahmestellen ohne registrierende Lastgangmessung«, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, Preisblatt 5 »Messstellenbetrieb ohne registrierende Lastgangmessung«, jährliche Messung, PDF-S. 4",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 14.10.2026. ET: Eintarifzähler, DT: Zweitarifzähler, jährliche Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stadtwerke-fellbach.de/de/Kopfnavigation/Netze1/Stromnetz/Netzzugang-Entgelte/"
     },
     {
      "nr": 27,
      "bez": "Gengenbach",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Gengenbach – Versorgungsbetriebe",
      "gp": 105.0,
      "ap": 8.76,
      "et": 12.0,
      "dt": 21.0,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stadtwerke-gengenbach.de/fileadmin/Dateien/Webseite/Dateien/Deine_Stadtwerke/Netze_Strom/Netznutzung/Netznutzungsentgelte_aktuell/Preisblatt_vorl_NNE_Strom_2027.pdf\n(Abschnitt 2 »SLP«, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, Abschnitt 5 »Messstellenbetrieb SLP«, PDF-S. 3",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. ET: Eintarifzähler, DT: Doppeltarifzähler (separate Tarifschaltuhr +14,44 €). mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stadtwerke-gengenbach.de"
     },
     {
      "nr": 28,
      "bez": "Gotha",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Gothaer Stadtwerke NETZ GmbH",
      "gp": 80.0,
      "ap": 6.74,
      "et": 8.28,
      "dt": 10.98,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.gothaer-stadtwerke-netz.de/_Resources/Persistent/2/0/4/8/20488bc1dd8a8b615c6e37ab3a3273c6a3c84ba7/NNE%20GSWN%20Strom%20Preisblatt_2%20%20oLM%20012027%20voraus.pdf\n(Preisblatt 2 »Entnahme ohne Leistungsmessung«, S. 1)",
+     "q_msb": "ET/DT: https://www.gothaer-stadtwerke-netz.de/_Resources/Persistent/a/3/9/3/a393d9597f74f9b358b284af1ac1d87b67916348/NNE%20GSWN%20Strom%20Preisblatt_5%20Messung%20012027%20voraus.pdf (Preisblatt 5, S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.gothaer-stadtwerke-netz.de"
     },
     {
      "nr": 29,
@@ -677,63 +721,74 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 30,
      "bez": "Hechingen",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Netze Hechingen GmbH & Co. KG",
      "gp": 84.0,
      "ap": 7.93,
      "et": 9.72,
      "dt": 15.67,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.netze-hechingen.de/stromanschluss/netznutzung/?tx_reintdownloadmanager_reintdlm%5Bdownloaduid%5D=6282&cHash=9ff8e0446a669e42765c8e215ac3ddc3\n(Preisblatt 2 »ohne Leistungsmessung«, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, Preisblatt 5b »Messstellenbetrieb ohne registrierende Leistungsmessung«, PDF-S. 6",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. Netzbetreiber ist die Netze Hechingen GmbH & Co. KG (nicht die Stadtwerke). mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.netze-hechingen.de/stromanschluss/netznutzung/"
     },
     {
      "nr": 31,
      "bez": "Karlsruhe",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Karlsruhe Netzservice GmbH",
      "gp": 90.0,
      "ap": 8.69,
      "et": 13.17,
-     "dt": 15.4,
+     "dt": 24.59,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.netzservice-swka.de/netze-wAssets/docs/downloads/vorlaeufige-preisblaetter-strom-2027.pdf\n(1.3 »SLP-Entnahmestellen«, PDF-S. 4)",
+     "q_msb": "ET/DT: wie Spalte I, 2.1.2 »Messstellenbetrieb SLP«, jährlich, PDF-S. 7",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 30.10.2026. ET: Eintarifzähler, DT: Zweitarifzähler, jährlicher Messturnus. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt). Abweichung zur Netzbetreiber-Liste: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
-     "geaendert": [],
-     "neu": true,
+     "geaendert": [
+      "dt"
+     ],
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt geprüft. Abweichung: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung). mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.netzservice-swka.de"
     },
     {
      "nr": 32,
@@ -746,15 +801,22 @@
      "mme": 21.01,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -769,63 +831,70 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 34,
      "bez": "MVV",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "MVV Netze GmbH",
      "gp": 90.0,
      "ap": 5.25,
      "et": 11.83,
      "dt": 14.53,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.mvv-netze.de/fileadmin/user_upload_mvv-netze/Dokumente/energie_beziehen/netzentgelte/strom/20261012_MVV_Netze_vorlaeufige_Preisblaetter_Strom_2027_Ma_ohneUmlagen.pdf\n(Preisblatt 2 »Kunden ohne Lastgangmessung«, PDF-S. 4)",
+     "q_msb": "ET/DT: wie Spalte I, »Kunden mit jährlicher Abrechnung / ohne Lastgangmessung«, PDF-S. 9",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 12.10.2026, Netzgebiete Mannheim, Ilvesheim, Ketsch, Neu-Edingen. DT: Zweitarif- oder Zweirichtungszähler. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.mvv-netze.de"
     },
     {
      "nr": 35,
      "bez": "Osthessen Netz GmbH",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "OsthessenNetz GmbH",
      "gp": 84.0,
      "ap": 3.78,
      "et": 12.12,
      "dt": 12.12,
-     "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
+     "mme": 21.01,
+     "q_nne": "https://osthessennetz.de/download/7561/ (»Vorl. Preisblatt für den Netzzugang Strom, gültig ab 01.01.2027«)\n(2.1 »Entgelte für Netznutzung ohne ¼-h-Leistungsmessung«, PDF-S. 3)",
+     "q_msb": "ET/DT: wie Spalte I, 3.2 »Messeinrichtungen für Kunden ohne Leistungsmessung«, PDF-S. 5\nmME: https://osthessennetz.de/download/7703/ (»Preisblatt für den Messstellenbetrieb, gültig ab 01.01.2027«, S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. AP 3,78 ct laut Preisblatt (Standardlaststufe). ET und DT gleicher Preis 12,12 € (Schaltgerät zusätzlich 14,64 €). mME 21,01 € netto / 25,00 € brutto (Stand 30.10.2026).",
      "flags": [],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
      },
-     "seite": ""
+     "seite": "https://osthessennetz.de"
     },
     {
      "nr": 36,
@@ -838,40 +907,53 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 37,
      "bez": "Regiowerk Bodensee",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
-     "gp": 60.0,
-     "ap": 9.22,
-     "et": 8.96,
-     "dt": 18.88,
+     "firma": "Regionalwerk Bodensee Netze GmbH & Co. KG",
+     "gp": 29.96,
+     "ap": 8.05,
+     "et": 7.48,
+     "dt": 17.26,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.rw-bodensee.de/fileadmin/user_upload/Documents/2-Netze/2-Stromnetz/Preisblaetter/Strom-Netznutzung-Preisblatt-2027.pdf\n(Abschnitt 2 »Netznutzung ohne registrierende Lastgangmessung (SLP)«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, Abschnitt 7 »Messstellenbetriebspreise SLP«, jährliche Ablesung, PDF-S. 4",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Preisblatt nennt Tagespreise: GP 0,08208219 €/Tag × 365 = 29,96 €/a; AP 0,0805 €/kWh = 8,05 ct; ET 0,02049315 €/Tag × 365 = 7,48 €; DT (Einrichtungszähler Zweitarif) 0,04728767 €/Tag × 365 = 17,26 €. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt). Abweichung zur Netzbetreiber-Liste: GP: Liste 60,00 → Preisblatt 29,96 €; AP: Liste 9,22 → 8,05 ct; ET: Liste 8,96 → 7,48 €; DT: Liste 18,88 → 17,26 €.",
+     "flags": [
+      "mme"
+     ],
      "info": [],
-     "geaendert": [],
-     "neu": true,
+     "geaendert": [
+      "gp",
+      "ap",
+      "et",
+      "dt"
+     ],
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt geprüft. Abweichung: GP: Liste 60,00 → Preisblatt 29,96 €; AP: Liste 9,22 → 8,05 ct; ET: Liste 8,96 → 7,48 €; DT: Liste 18,88 → 17,26 €. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.rw-bodensee.de"
     },
     {
      "nr": 38,
@@ -884,155 +966,166 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen. In der Liste waren keine Werte eingetragen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 39,
      "bez": "Sigmaringen",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Sigmaringen",
      "gp": 107.96,
      "ap": 7.64,
      "et": 9.95,
      "dt": 13.26,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stadtwerke-sigmaringen.de/de/Kopfnavigation/Netze/Stromnetz1/Netzzugang-Entgelte/Vorlaeufige-Netznutzungsentgelte-Strom-ab-01.01.2027.pdf\n(2.1 »Kunden ohne Leistungsmessung«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, jährliche Messung, PDF-S. 2",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 15.10.2026. ET: Eintarifzähler, DT: Doppeltarifzähler, jährliche Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stadtwerke-sigmaringen.de/de/Kopfnavigation/Netze/Stromnetz1/Netzzugang-Entgelte/"
     },
     {
      "nr": 40,
      "bez": "SVS",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Villingen-Schwenningen GmbH",
      "gp": 60.0,
      "ap": 6.79,
      "et": 13.72,
      "dt": 25.75,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.svs-energie.de/fileadmin/user_upload/Netze/Strom/Netzentgelte/SVS_Preisblatt_Strom_2027_vorlaeufig.pdf\n(2.1 »Entgelte für Netznutzung«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, 2.4 »Messstellenbetrieb (inkl. Messung)«, jährliche Messung, PDF-S. 4",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 13.10.2026. DT: Zweitarif-/Zweirichtungszähler. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.svs-energie.de"
     },
     {
      "nr": 41,
      "bez": "SW am See",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerk am See GmbH & Co. KG",
      "gp": 51.09,
      "ap": 8.21,
      "et": 10.9,
      "dt": 21.8,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzzugang-Entgelte/202-SWSee-vorlaeufiges-Preisblatt-Netznutzung-Stromnetz-fuer-das-Jahr-2027-fiktiv.pdf\n(2.3 »Preise für Kunden ohne Leistungsmessung«, PDF-S. 2)",
+     "q_msb": "ET/DT: wie Spalte I, Abschnitt 3 »Messung und Messstellenbetrieb«, jährliche Ablesung, PDF-S. 4",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Dateiname enthält »fiktiv«, das Blatt weist aber in 2.3 die geltenden vorläufigen Preise aus (die fiktiven Werte ohne Bundeszuschuss stehen nur informativ in 2.1b/2.1c). mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzzugang-Entgelte/"
     },
     {
      "nr": 42,
      "bez": "Tübingen",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Tübingen GmbH",
      "gp": 96.0,
      "ap": 8.22,
      "et": 15.2,
      "dt": 25.06,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "q_nne": "https://www.swtue.de/fileadmin/user_upload/5Netze/Netznutzung/Netzentgelte_Strom/Preisblatt_Netzentgelte_Strom_2027__vorl%C3%A4ufig_.pdf\n(Preisblatt 4 »SLP allgemein«, PDF-S. 5)",
+     "q_msb": "ET/DT: wie Spalte I, »Kunden ohne registrierende Lastgangmessung«, jährliche Messung, PDF-S. 7",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "ET: Eintarifzähler, DT: Doppeltarifzähler, jährliche Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.swtue.de"
     },
     {
      "nr": 43,
      "bez": "Überlandwerk Mittelbaden",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "E-Werk Netze GmbH & Co. KG (Netz des E-Werk Mittelbaden)",
      "gp": 98.0,
      "ap": 7.29,
      "et": 7.09,
      "dt": 16.19,
-     "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
+     "mme": 21.01,
+     "q_nne": "https://www.ew-netze.de/sites/default/files/media_document/2026-10/Vorl%C3%A4ufige%20Netzentgelte%202027%20der%20E-Werk%20Netze%20GmbH%20%26%20Co.%20KG.pdf\n(2.1 »Haushalt / Landwirtschaft / Gewerbe / Sonstige«, PDF-S. 5)",
+     "q_msb": "ET/DT: https://www.ew-netze.de/sites/default/files/media_document/2026-10/Preisblatt_MSB_2027.pdf (Abschnitt 2, jährlich, S. 2)\nmME: dasselbe Blatt, »Moderne Messeinrichtungen in der Niederspannung«, S. 3",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 08.10.2026 (MSB-Blatt 29.10.2026). ET: Eintarifzählung, DT: Doppeltarifzählung, jährlich. mME 21,01 € netto / 25,00 € brutto.",
      "flags": [],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
      },
-     "seite": ""
+     "seite": "https://www.ew-netze.de"
     },
     {
      "nr": 44,
      "bez": "Ulm",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
-     "gp": null,
-     "ap": null,
-     "et": null,
-     "dt": null,
+     "firma": "Stadtwerke Ulm/Neu-Ulm Netze GmbH",
+     "gp": 116.8,
+     "ap": 8.29,
+     "et": 11.5,
+     "dt": 19.5,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen. In der Liste waren keine Werte eingetragen.",
-     "flags": [],
+     "q_nne": "https://www.ulm-netze.de/fileadmin/content/downloadcenter/Strom/Preisblaetter/ulm-netze-strom-netznutzungspreise-vorlaeufig-2027.pdf\n(»Niederspannungsnetz 0,4 kV, synthetisch nach VDEW«, PDF-S. 3)",
+     "q_msb": "ET/DT: wie Spalte I, »Verrechnungspreise für Kunden ohne registrierende Leistungsmessung«, jährliche Ablesung, PDF-S. 8",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Veröffentlichung 15.10.2026. DT: »Zweitarifzähler mit Schaltgerät«. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.ulm-netze.de"
     },
     {
      "nr": 45,
@@ -1045,15 +1138,22 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -1068,40 +1168,48 @@
      "mme": null,
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen.",
-     "flags": [],
+     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "flags": [
+      "gp",
+      "ap",
+      "et",
+      "dt",
+      "mme",
+      "stand",
+      "hinweis"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
      },
      "seite": ""
     },
     {
      "nr": 47,
      "bez": "Wiesbaden",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
-     "gp": null,
-     "ap": null,
-     "et": null,
-     "dt": null,
+     "firma": "Stadtwerke Wiesbaden Netz GmbH",
+     "gp": 55.0,
+     "ap": 8.4,
+     "et": 17.4,
+     "dt": 47.64,
      "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste übernommen (12.11.2026) · noch nicht gegen das offizielle Preisblatt geprüft",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ (Reiter „Vorläufig“) und werden bei der nächsten Recherche mit dem offiziellen Preisblatt 2027 abgeglichen. In der Liste waren keine Werte eingetragen.",
-     "flags": [],
+     "q_nne": "https://www.sw-netz.de/wp-content/uploads/Preisblatt-ab-01.01.2027-Internet_Vorlaeufig.pdf\n(Preisblatt 5 »Entnahme ohne Lastgangmessung«, Niederspannung, PDF-S. 6)",
+     "q_msb": "ET/DT: wie Spalte I, Preisblatt 6 »Messstellenbetrieb bei SLP-Kunden«, PDF-S. 8",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Stand 13.10.2026, Netzgebiete Wiesbaden und Taunusstein. DT: Doppeltarif-Zähler 47,64 € (Tarifschaltgerät 21,00 € laut Blatt enthalten). mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
+     "flags": [
+      "mme"
+     ],
      "info": [],
      "geaendert": [],
-     "neu": true,
      "update": {
-      "datum": "12.11.2026",
-      "text": "Neu aufgenommen aus Ihrer Netzbetreiber-Liste."
+      "datum": "16.11.2026",
+      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME noch offen."
      },
-     "seite": ""
+     "seite": "https://www.sw-netz.de"
     }
    ]
   },
@@ -1340,7 +1448,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1360,7 +1467,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1380,7 +1486,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1400,7 +1505,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1420,7 +1524,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1440,7 +1543,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1460,7 +1562,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1480,7 +1581,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1500,7 +1600,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1520,7 +1619,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1540,7 +1638,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1560,7 +1657,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1580,7 +1676,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1600,7 +1695,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1620,7 +1714,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1640,7 +1733,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1660,7 +1752,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1680,7 +1771,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1700,7 +1790,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1720,7 +1809,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1740,7 +1828,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1760,7 +1847,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1780,7 +1866,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1800,7 +1885,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1820,7 +1904,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1840,7 +1923,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1860,7 +1942,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1880,7 +1961,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1900,7 +1980,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1920,7 +1999,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1940,7 +2018,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1960,7 +2037,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -1980,7 +2056,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2000,7 +2075,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2020,7 +2094,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2040,7 +2113,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     }
    ]
@@ -2280,7 +2352,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2300,7 +2371,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2320,7 +2390,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2340,7 +2409,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2360,7 +2428,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2380,7 +2447,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2400,7 +2466,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2420,7 +2485,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2440,7 +2504,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2460,7 +2523,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2480,7 +2542,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2500,7 +2561,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2520,7 +2580,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2540,7 +2599,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2560,7 +2618,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2580,7 +2637,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2600,7 +2656,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2620,7 +2675,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2640,7 +2694,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2660,7 +2713,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2680,7 +2732,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2700,7 +2751,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2720,7 +2770,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2740,7 +2789,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2760,7 +2808,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2780,7 +2827,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2800,7 +2846,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2820,7 +2865,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2840,7 +2884,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2860,7 +2903,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2880,7 +2922,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2900,7 +2941,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2920,7 +2960,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2940,7 +2979,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2960,7 +2998,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -2980,7 +3017,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     }
    ]
@@ -3220,7 +3256,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3240,7 +3275,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3260,7 +3294,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3280,7 +3313,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3300,7 +3332,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3320,7 +3351,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3340,7 +3370,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3360,7 +3389,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3380,7 +3408,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3400,7 +3427,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3420,7 +3446,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3440,7 +3465,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3460,7 +3484,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3480,7 +3503,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3500,7 +3522,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3520,7 +3541,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3540,7 +3560,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3560,7 +3579,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3580,7 +3598,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3600,7 +3617,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3620,7 +3636,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3640,7 +3655,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3660,7 +3674,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3680,7 +3693,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3700,7 +3712,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3720,7 +3731,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3740,7 +3750,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3760,7 +3769,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3780,7 +3788,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3800,7 +3807,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3820,7 +3826,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3840,7 +3845,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3860,7 +3864,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3880,7 +3883,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3900,7 +3902,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     },
     {
@@ -3920,7 +3921,6 @@
      "info": [],
      "geaendert": [],
      "update": null,
-     "neu": true,
      "seite": ""
     }
    ]
