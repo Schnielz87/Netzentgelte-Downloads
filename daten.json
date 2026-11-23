@@ -1,16 +1,16 @@
 {
- "aktualisiert": "2026-11-16T12:00:00Z",
+ "aktualisiert": "2026-11-23T06:00:00Z",
  "jahre": {
   "2027": {
    "meta": {
-    "geprueft": "2026-11-16T12:00:00Z",
-    "geprueft_text": "16.11.2026",
+    "geprueft": "2026-11-23T06:00:00Z",
+    "geprueft_text": "23.11.2026",
     "aenderungen": [
-     "Prüfung 16.11.2026: alle 11 bisherigen Netzbetreiber unverändert; Schleswig-Holstein Netz jetzt aus dem vorläufigen Preisblatt 2027 erfasst.",
-     "30 der 36 Netzbetreiber aus Ihrer Liste gegen offizielle Preisblätter 2027 geprüft und mit Quellen hinterlegt.",
-     "Abweichungen zur Netzbetreiber-Liste: Energienetze Mittelrhein (GP, DT), Karlsruhe (DT), Regionalwerk Bodensee (alle vier Werte – Listenwerte gehören zu Stadtwerke Rendsburg).",
-     "Noch offen (gelb, Listenwerte ungeprüft): Bad Kissingen, Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz – Websites blockieren automatische Abrufe.",
-     "mME noch offen bei: Schleswig-Holstein Netz GmbH, Bad Kissingen, Baden-Baden, Badenova, Bayernwerke, E.DIS, Emden, EnTro, Erfurt, Hamburg Stromnetz, Karlsruhe, Kreiswerke Main-Kinzig, Pullach, Wesernetz Bremen, Westnetz."
+     "Wochenprüfung 23.11.2026: alle hinterlegten Preisblätter erneut geladen – keine Preisänderungen, noch keine endgültigen Blätter.",
+     "Neu: Stadtwerke Bad Kissingen (Website wieder erreichbar) – Listenwerte bestätigt, mME 21,01 € ergänzt.",
+     "Abweichungen zur Netzbetreiber-Liste (unverändert): Energienetze Mittelrhein (GP, DT), Karlsruhe (DT), Regionalwerk Bodensee (Listenwerte gehören zu Stadtwerke Rendsburg).",
+     "Noch offen (gelb, Websites blockieren automatische Abrufe): Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz.",
+     "mME noch offen bei: Schleswig-Holstein Netz GmbH, Baden-Baden, Badenova, Bayernwerke, E.DIS, Emden, EnTro, Erfurt, Hamburg Stromnetz, Karlsruhe, Kreiswerke Main-Kinzig, Pullach, Wesernetz Bremen, Westnetz."
     ]
    },
    "rows": [
@@ -30,8 +30,8 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
-      "text": "Neue Fassung V1.1 vom 26.10.2026 (nur § 19-Aufschläge ergänzt). Alle 5 Werte unverändert."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [
       "mme"
@@ -54,8 +54,8 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
-      "text": "Gesamt-Preisblatt neu hochgeladen (17 statt 15 Seiten). Alle 5 Werte unverändert."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [],
      "seite": "https://www.naturenergie-netze.de/netzentgelte-2027"
@@ -76,8 +76,8 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
-      "text": "Neue Fassung vom 26.10.2026 (neues Layout). Alle 5 Werte unverändert."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [
       "mme"
@@ -100,8 +100,8 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
-      "text": "mME-Preisblatt unter neuem Link, Inhalt identisch. Werte unverändert."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [
       "mme"
@@ -124,7 +124,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
+      "datum": "23.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -148,7 +148,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
+      "datum": "23.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -172,8 +172,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 (von Ihnen bereitgestellt) ausgewertet – Werte erstmals erfasst. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [],
      "seite": "https://www.sh-netz.com/de/schleswig-holstein-netz/netzinformation/netzentgelte.html"
@@ -194,7 +194,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
+      "datum": "23.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -216,8 +216,8 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
-      "text": "Neues mME-Preisblatt gültig ab 01.01.2027 veröffentlicht. mME bleibt 21,01 € – jetzt mit eigenem 2027-Nachweis."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "info": [],
      "seite": "https://www.thuega-netze.de/marktpartner/"
@@ -242,7 +242,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
+      "datum": "23.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -264,7 +264,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "11.11.2026",
+      "datum": "23.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -289,8 +289,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stwan.de"
     },
@@ -313,40 +313,32 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.arnstadt-netz.de"
     },
     {
      "nr": 14,
      "bez": "Bad Kissingen",
-     "firma": "Firmierung wird bei der nächsten Recherche ermittelt",
+     "firma": "Stadtwerke Bad Kissingen GmbH",
      "gp": 119.41,
      "ap": 8.28,
      "et": 16.81,
      "dt": 33.61,
-     "mme": null,
-     "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
-     "q_msb": "",
-     "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
-     "flags": [
-      "gp",
-      "ap",
-      "et",
-      "dt",
-      "mme",
-      "stand",
-      "hinweis"
-     ],
+     "mme": 21.01,
+     "q_nne": "https://stwkiss.de/download/vorlaeufiges-preisblatt-netzentgelte-strom-2027/\n(»Leistungspreissystem für Entnahme ohne Leistungsmessung – Jahrespreissystem«, Niederspannung, PDF-S. 1)",
+     "q_msb": "ET/DT: wie Spalte I, »Messstellenbetrieb (Entnahme)«, PDF-S. 3\nmME: https://stwkiss.de/download/preisblatt-msb-anschlussnutzer-anlagenbetreiber-lieferanten-imsys-mme/ (Spalte 2027, S. 1)",
+     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "hinweis": "Vorläufiges Preisblatt Netzentgelt Strom gültig ab 01.01.2027. ET: Eintarifzähler, DT: Zweitarifzähler. mME 21,01 € netto / 25,00 € brutto laut gMSB-Preisblatt mit eigener Spalte 2027. Website war am 16.11. nicht erreichbar, am 23.11. wieder.",
+     "flags": [],
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Offizielles Preisblatt 2027 jetzt erreichbar – Werte Ihrer Liste bestätigt, mME erstmals erfasst."
      },
-     "seite": ""
+     "seite": "https://stwkiss.de/netze/netzanschluss-und-planauskunft/"
     },
     {
      "nr": 15,
@@ -367,8 +359,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-baden-baden.de"
     },
@@ -391,8 +383,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://badenovanetze.de"
     },
@@ -408,7 +400,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -421,8 +413,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -445,8 +437,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stromnetz.berlin"
     },
@@ -469,8 +461,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.bew-netze.de"
     },
@@ -486,7 +478,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -499,8 +491,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -523,8 +515,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://stadtwerke-emden.de/netz/veroeffentlichungspflichten/stromnetz/netzzugang-entgelte"
     },
@@ -545,8 +537,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://netz.swe-emmendingen.de"
     },
@@ -565,13 +557,10 @@
      "hinweis": "Stand 14.10.2026. ET und DT haben denselben Preis (»Eintarifzähler, Zweitarifzähler«, jährliche Ablesung 12,85 €); Tarifschaltung zusätzlich 10,00 €/a. mME 21,01 € netto / 25,00 € brutto (gMSB-Preisblatt gültig ab 01.02.2027, bis dahin gleicher Preis aus Blatt ab 01.05.2026). Abweichung zur Netzbetreiber-Liste: GP: Liste 65,00 → Preisblatt 83,95 €; DT: Liste 15,56 → Preisblatt 12,85 € (15,56 € ist der Eintarifpreis bei halbjährlicher Ablesung).",
      "flags": [],
      "info": [],
-     "geaendert": [
-      "gp",
-      "dt"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt geprüft. Abweichung: GP: Liste 65,00 → Preisblatt 83,95 €; DT: Liste 15,56 → Preisblatt 12,85 € (15,56 € ist der Eintarifpreis bei halbjährlicher Ablesung)."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.energienetze-mittelrhein.de/stromnetz/netzzugang-und-netzentgelte"
     },
@@ -594,8 +583,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtro.de"
     },
@@ -618,8 +607,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swe-netz.de/pb/netz/startseite/netzzugang/netzentgelte_Strom"
     },
@@ -642,8 +631,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-fellbach.de/de/Kopfnavigation/Netze1/Stromnetz/Netzzugang-Entgelte/"
     },
@@ -666,8 +655,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-gengenbach.de"
     },
@@ -690,8 +679,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.gothaer-stadtwerke-netz.de"
     },
@@ -707,7 +696,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -720,8 +709,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -744,8 +733,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netze-hechingen.de/stromanschluss/netznutzung/"
     },
@@ -766,12 +755,10 @@
       "mme"
      ],
      "info": [],
-     "geaendert": [
-      "dt"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt geprüft. Abweichung: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung). mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netzservice-swka.de"
     },
@@ -792,8 +779,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ewk-gmbh.de/netze/stromnetz/netznutzung-entgelte/"
     },
@@ -816,8 +803,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME noch offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.kwmk-netz.de/marktpartner/stromlieferanten/netzentgelte"
     },
@@ -840,8 +827,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.mvv-netze.de"
     },
@@ -862,8 +849,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://osthessennetz.de"
     },
@@ -879,7 +866,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -892,8 +879,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -914,15 +901,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "gp",
-      "ap",
-      "et",
-      "dt"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt geprüft. Abweichung (Listenwerte entsprechen exakt Stadtwerke Rendsburg – vermutlich Zeile verrutscht): GP: Liste 60,00 → Preisblatt 29,96 €; AP: Liste 9,22 → 8,05 ct; ET: Liste 8,96 → 7,48 €; DT: Liste 18,88 → 17,26 €. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rw-bodensee.de"
     },
@@ -945,8 +927,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer)."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rendsburgernetz-sh.de/netzsparte/strom/veroeffentlichungspflichten"
     },
@@ -969,8 +951,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-sigmaringen.de/de/Kopfnavigation/Netze/Stromnetz1/Netzzugang-Entgelte/"
     },
@@ -993,8 +975,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.svs-energie.de"
     },
@@ -1017,8 +999,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzzugang-Entgelte/"
     },
@@ -1041,8 +1023,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt. mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtue.de"
     },
@@ -1063,8 +1045,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – Werte Ihrer Liste bestätigt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ew-netze.de"
     },
@@ -1087,8 +1069,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ulm-netze.de"
     },
@@ -1111,8 +1093,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Gegen offizielles Preisblatt 2027 geprüft – GP/AP Ihrer Liste bestätigt, ET/DT erstmals erfasst. mME offen."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.wesernetz.de/fuer-partner/energielieferanten/stromnetz/entgelte-hb-bhv"
     },
@@ -1128,7 +1110,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 16.11.2026: Preisblatt 2027 nicht auffindbar oder Website blockiert automatische Abrufe.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -1141,8 +1123,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Offizielles Preisblatt 2027 noch nicht gefunden – Listenwerte ungeprüft."
+      "datum": "23.11.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -1165,8 +1147,8 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "16.11.2026",
-      "text": "Werte erstmals aus dem offiziellen Preisblatt 2027 erfasst (in Ihrer Liste leer). mME aus unbefristetem gMSB-Preisblatt ergänzt."
+      "datum": "23.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.sw-netz.de"
     }
