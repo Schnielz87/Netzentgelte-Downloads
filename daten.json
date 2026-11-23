@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-23T06:00:00Z",
+ "aktualisiert": "2026-11-23T06:30:00Z",
  "jahre": {
   "2027": {
    "meta": {
@@ -3871,11 +3871,11 @@
   "jahre": {
    "2027": {
     "meta": {
-     "geprueft": "2026-11-16T05:30:00Z",
-     "geprueft_text": "16.11.2026",
+     "geprueft": "2026-11-23T06:30:00Z",
+     "geprueft_text": "23.11.2026",
      "aenderungen": [
-      "Keine Preisänderungen: alle 31 hinterlegten vorläufigen Gas-Preisblätter 2027 unverändert, noch keine endgültigen Fassungen veröffentlicht.",
-      "Offen: Schleswig-Holstein Netz (Website blockiert automatische Abrufe)."
+      "Wochenprüfung 23.11.2026: alle 31 hinterlegten Gas-Preisblätter erneut geladen und Werte abgeglichen – keine Preisänderungen, noch keine endgültigen Blätter.",
+      "Offen: Schleswig-Holstein Netz (Website blockiert automatische Abrufe, auch direkte PDF-Links)."
      ]
     },
     "rows": [
@@ -3994,7 +3994,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4082,7 +4082,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4170,7 +4170,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4264,7 +4264,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4350,7 +4350,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4453,7 +4453,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4515,7 +4515,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4618,7 +4618,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4690,7 +4690,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4776,7 +4776,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4872,7 +4872,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4986,7 +4986,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5077,7 +5077,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5163,7 +5163,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5254,7 +5254,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5340,7 +5340,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5431,7 +5431,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5514,7 +5514,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5610,7 +5610,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5704,7 +5704,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5777,13 +5777,13 @@
       "q_msb": "",
       "seite": "https://www.sh-netz.com/de/schleswig-holstein-netz/netzinformation/netzentgelte.html",
       "stand": "offen · Prüfstand 16.11.2026",
-      "hinweis": "Website von SH Netz (sh-netz.com) blockiert automatische Abrufe (Cloudflare, erneut geprüft am 16.11.2026). Bitte Gas-Preisblatt 2027 manuell bereitstellen.",
+      "hinweis": "Website von SH Netz (sh-netz.com) blockiert automatische Abrufe (Cloudflare, erneut geprüft am 16.11.2026). Bitte Gas-Preisblatt 2027 manuell bereitstellen. Prüfstand 23.11.2026: Website blockiert automatische Abrufe (403), auch direkte PDF-Links – bitte Preisblatt bereitstellen.",
       "flags": [],
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
-       "text": "Erneut geprüft – Website weiterhin für automatische Abrufe gesperrt."
+       "datum": "23.11.2026",
+       "text": "sh-netz.com blockiert weiterhin automatische Abrufe (403) – Werte offen."
       }
      },
      {
@@ -5876,7 +5876,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6003,7 +6003,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6114,7 +6114,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6208,7 +6208,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6304,7 +6304,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6398,7 +6398,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6489,7 +6489,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6578,7 +6578,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6672,7 +6672,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6758,7 +6758,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6852,7 +6852,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "16.11.2026",
+       "datum": "23.11.2026",
        "text": "Geprüft, keine Änderung."
       }
      }
