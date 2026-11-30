@@ -1,13 +1,12 @@
 {
- "aktualisiert": "2026-11-23T06:30:00Z",
+ "aktualisiert": "2026-11-30T06:00:00Z",
  "jahre": {
   "2027": {
    "meta": {
-    "geprueft": "2026-11-23T06:00:00Z",
-    "geprueft_text": "23.11.2026",
+    "geprueft": "2026-11-30T06:00:00Z",
+    "geprueft_text": "30.11.2026",
     "aenderungen": [
-     "Wochenprüfung 23.11.2026: alle hinterlegten Preisblätter erneut geladen – keine Preisänderungen, noch keine endgültigen Blätter.",
-     "Neu: Stadtwerke Bad Kissingen (Website wieder erreichbar) – Listenwerte bestätigt, mME 21,01 € ergänzt.",
+     "Wochenprüfung 30.11.2026: alle hinterlegten Preisblätter erneut geladen – keine Preisänderungen, noch keine endgültigen Blätter.",
      "Abweichungen zur Netzbetreiber-Liste (unverändert): Energienetze Mittelrhein (GP, DT), Karlsruhe (DT), Regionalwerk Bodensee (Listenwerte gehören zu Stadtwerke Rendsburg).",
      "Noch offen (gelb, Websites blockieren automatische Abrufe): Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz.",
      "mME noch offen bei: Schleswig-Holstein Netz GmbH, Baden-Baden, Badenova, Bayernwerke, E.DIS, Emden, EnTro, Erfurt, Hamburg Stromnetz, Karlsruhe, Kreiswerke Main-Kinzig, Pullach, Wesernetz Bremen, Westnetz."
@@ -30,7 +29,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -54,7 +53,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -76,7 +75,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -100,7 +99,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -124,7 +123,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -148,7 +147,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -172,7 +171,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -194,7 +193,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -216,7 +215,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -242,7 +241,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -264,7 +263,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -289,7 +288,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stwan.de"
@@ -313,7 +312,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.arnstadt-netz.de"
@@ -335,8 +334,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
-      "text": "Offizielles Preisblatt 2027 jetzt erreichbar – Werte Ihrer Liste bestätigt, mME erstmals erfasst."
+      "datum": "30.11.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://stwkiss.de/netze/netzanschluss-und-planauskunft/"
     },
@@ -359,7 +358,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-baden-baden.de"
@@ -383,7 +382,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://badenovanetze.de"
@@ -400,7 +399,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 30.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -413,7 +412,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
@@ -437,7 +436,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stromnetz.berlin"
@@ -461,7 +460,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.bew-netze.de"
@@ -478,7 +477,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 30.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -491,7 +490,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
@@ -515,7 +514,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://stadtwerke-emden.de/netz/veroeffentlichungspflichten/stromnetz/netzzugang-entgelte"
@@ -537,7 +536,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://netz.swe-emmendingen.de"
@@ -559,7 +558,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.energienetze-mittelrhein.de/stromnetz/netzzugang-und-netzentgelte"
@@ -583,7 +582,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtro.de"
@@ -607,7 +606,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swe-netz.de/pb/netz/startseite/netzzugang/netzentgelte_Strom"
@@ -631,7 +630,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-fellbach.de/de/Kopfnavigation/Netze1/Stromnetz/Netzzugang-Entgelte/"
@@ -655,7 +654,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-gengenbach.de"
@@ -679,7 +678,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.gothaer-stadtwerke-netz.de"
@@ -696,7 +695,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 30.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -709,7 +708,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
@@ -733,7 +732,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netze-hechingen.de/stromanschluss/netznutzung/"
@@ -757,7 +756,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netzservice-swka.de"
@@ -779,7 +778,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ewk-gmbh.de/netze/stromnetz/netznutzung-entgelte/"
@@ -803,7 +802,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.kwmk-netz.de/marktpartner/stromlieferanten/netzentgelte"
@@ -827,7 +826,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.mvv-netze.de"
@@ -849,7 +848,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://osthessennetz.de"
@@ -866,7 +865,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 30.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -879,7 +878,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
@@ -903,7 +902,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rw-bodensee.de"
@@ -927,7 +926,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rendsburgernetz-sh.de/netzsparte/strom/veroeffentlichungspflichten"
@@ -951,7 +950,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-sigmaringen.de/de/Kopfnavigation/Netze/Stromnetz1/Netzzugang-Entgelte/"
@@ -975,7 +974,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.svs-energie.de"
@@ -999,7 +998,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzzugang-Entgelte/"
@@ -1023,7 +1022,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtue.de"
@@ -1045,7 +1044,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ew-netze.de"
@@ -1069,7 +1068,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ulm-netze.de"
@@ -1093,7 +1092,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.wesernetz.de/fuer-partner/energielieferanten/stromnetz/entgelte-hb-bhv"
@@ -1110,7 +1109,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 23.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 30.11.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -1123,7 +1122,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
      },
      "seite": ""
@@ -1147,7 +1146,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "23.11.2026",
+      "datum": "30.11.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.sw-netz.de"
