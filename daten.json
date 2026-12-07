@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T06:00:00Z",
+ "aktualisiert": "2026-12-07T06:30:00Z",
  "jahre": {
   "2027": {
    "meta": {
@@ -3873,10 +3873,12 @@
   "jahre": {
    "2027": {
     "meta": {
-     "geprueft": "2026-11-30T06:30:00Z",
-     "geprueft_text": "30.11.2026",
+     "geprueft": "2026-12-07T06:30:00Z",
+     "geprueft_text": "07.12.2026",
      "aenderungen": [
-      "Wochenprüfung 30.11.2026: alle 31 hinterlegten Gas-Preisblätter erneut geladen und Werte abgeglichen – keine Preisänderungen, noch keine endgültigen Blätter.",
+      "Wochenprüfung 07.12.2026: keine Preisänderungen.",
+      "Endgültige Preisblätter 2027 veröffentlicht: Stadtwerke Konstanz und Netze-Gesellschaft Südwest – Werte identisch mit den vorläufigen Blättern.",
+      "Alle übrigen 29 Preisblätter erneut geladen und abgeglichen – unverändert, noch vorläufig.",
       "Offen: Schleswig-Holstein Netz (Website blockiert automatische Abrufe, auch direkte PDF-Links)."
      ]
     },
@@ -3996,7 +3998,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4084,7 +4086,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4172,7 +4174,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4266,7 +4268,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4352,7 +4354,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4455,7 +4457,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4517,7 +4519,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4620,7 +4622,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4692,7 +4694,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4778,7 +4780,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -4865,17 +4867,17 @@
         "messung": null
        }
       ],
-      "q_nne": "https://www.enwg-veroeffentlichungen.de/konstanz/Netze/Gasnetz/Netzzugang-Entgelte-/SWK-NNE-Gas-2027-vorl-gesch.xlsx (Excel; Preisblatt 1 SLP; Preisblatt 3 MSB/Messung)",
+      "q_nne": "https://www.enwg-veroeffentlichungen.de/konstanz/Netze/Gasnetz/Netzzugang-Entgelte-/SWK-NNE-Gas-2027-end.xlsx (Excel, endgültig; Preisblatt 1 SLP; Preisblatt 3 MSB/Messung)",
       "q_msb": "wie Netzentgelte-Preisblatt",
       "seite": "https://www.enwg-veroeffentlichungen.de/konstanz/Netze/",
-      "stand": "vorläufig · Stand 10.10.2026 · gültig ab 01.01.2027",
-      "hinweis": "Preisblatt wird als Excel veröffentlicht. 6 Stufen (Ihre Liste: 5). Messung jährlich 16,00 €/a (Balgengaszähler-MSB).",
+      "stand": "endgültig · Datei vom 01.12.2026 · gültig ab 01.01.2027",
+      "hinweis": "Preisblatt wird als Excel veröffentlicht. 6 Stufen (Ihre Liste: 5). Messung jährlich 16,00 €/a (Balgengaszähler-MSB). Endgültiges Preisblatt (01.12.2026) bestätigt alle Werte des vorläufigen Blatts.",
       "flags": [],
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
-       "text": "Geprüft, keine Änderung."
+       "datum": "07.12.2026",
+       "text": "Endgültiges Preisblatt 2027 veröffentlicht (01.12.2026) – alle Werte unverändert gegenüber dem vorläufigen Blatt."
       }
      },
      {
@@ -4988,7 +4990,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5079,7 +5081,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5165,7 +5167,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5256,7 +5258,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5342,7 +5344,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5433,7 +5435,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5516,7 +5518,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5612,7 +5614,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5706,7 +5708,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -5779,12 +5781,12 @@
       "q_msb": "",
       "seite": "https://www.sh-netz.com/de/schleswig-holstein-netz/netzinformation/netzentgelte.html",
       "stand": "offen · Prüfstand 16.11.2026",
-      "hinweis": "Website von SH Netz (sh-netz.com) blockiert automatische Abrufe (Cloudflare, erneut geprüft am 16.11.2026). Bitte Gas-Preisblatt 2027 manuell bereitstellen. Prüfstand 30.11.2026: Website blockiert automatische Abrufe (403), auch direkte PDF-Links – bitte Preisblatt bereitstellen.",
+      "hinweis": "Website von SH Netz (sh-netz.com) blockiert automatische Abrufe (Cloudflare, erneut geprüft am 16.11.2026). Bitte Gas-Preisblatt 2027 manuell bereitstellen. Prüfstand 07.12.2026: Website blockiert automatische Abrufe (403), auch direkte PDF-Links – bitte Preisblatt bereitstellen.",
       "flags": [],
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "sh-netz.com blockiert weiterhin automatische Abrufe (403) – Werte offen."
       }
      },
@@ -5878,7 +5880,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6005,7 +6007,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6116,7 +6118,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6210,7 +6212,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6306,7 +6308,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6391,17 +6393,17 @@
         "messung": null
        }
       ],
-      "q_nne": "https://www.netze-suedwest.de/_Resources/Persistent/7/f/b/c/7fbc49406e3d0f7f66bcfe2e103e6be8114b6f61/20261006_NGS_vorl%C3%A4ufiges_Preisblatt_2027_V1.pdf (Tabelle 1 SLP, S. 3; Tabelle 4/5 Messung/MSB)",
+      "q_nne": "https://www.netze-suedwest.de/_Resources/Persistent/7/a/9/2/7a92415002faaf948e9162c546df77825e95addd/20261201_NGS_endg%C3%BCltiges_Preisblatt_2027.pdf (Version 2.0, Tabelle 1 SLP S. 3; Tabelle 4 Messung S. 8; Tabelle 5 MSB S. 9)",
       "q_msb": "wie Netzentgelte-Preisblatt",
       "seite": "https://www.netze-suedwest.de/lieferanten",
-      "stand": "vorläufig · Stand Oktober 2026 · gültig 01.01.–31.12.2027",
-      "hinweis": "Preisblatt hat 7 Stufen (Ihre Liste: 6). Messung jährlich 10,30 €/a.",
+      "stand": "endgültig · Version 2.0, Stand Dezember 2026 (01.12.2026) · gültig 01.01.–31.12.2027",
+      "hinweis": "Preisblatt hat 7 Stufen (Ihre Liste: 6). Messung jährlich 10,30 €/a. Endgültiges Preisblatt (Version 2.0, 01.12.2026) bestätigt alle Werte des vorläufigen Blatts.",
       "flags": [],
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
-       "text": "Geprüft, keine Änderung."
+       "datum": "07.12.2026",
+       "text": "Endgültiges Preisblatt 2027 veröffentlicht (Version 2.0, 01.12.2026) – alle Werte unverändert gegenüber dem vorläufigen Blatt."
       }
      },
      {
@@ -6491,7 +6493,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6580,7 +6582,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6674,7 +6676,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6760,7 +6762,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      },
@@ -6854,7 +6856,7 @@
       "info": [],
       "geaendert": [],
       "update": {
-       "datum": "30.11.2026",
+       "datum": "07.12.2026",
        "text": "Geprüft, keine Änderung."
       }
      }
