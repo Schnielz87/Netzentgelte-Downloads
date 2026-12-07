@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T06:30:00Z",
+ "aktualisiert": "2026-12-07T13:00:00Z",
  "jahre": {
   "2027": {
    "meta": {
@@ -10,7 +10,8 @@
      "Alle übrigen Preisblätter erneut geladen – keine Änderungen, noch keine endgültigen Blätter.",
      "Abweichungen zur Netzbetreiber-Liste: Energienetze Mittelrhein (GP, DT), Karlsruhe (DT), Regionalwerk Bodensee (Listenwerte gehören zu Stadtwerke Rendsburg), Hechingen (AP).",
      "Noch offen (gelb, Websites blockieren automatische Abrufe): Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz.",
-     "mME noch offen bei: Schleswig-Holstein Netz GmbH, Baden-Baden, Badenova, Bayernwerke, E.DIS, Emden, EnTro, Erfurt, Hamburg Stromnetz, Karlsruhe, Kreiswerke Main-Kinzig, Pullach, Wesernetz Bremen, Westnetz."
+     "mME nachrecherchiert (07.12.2026): Badenova, Karlsruhe, Main-Kinzig, EnTro, Emden, Erfurt ergänzt (21,01 €); Wesernetz 16,81 € (Blatt von 2017, fraglich).",
+     "mME noch offen bei: Schleswig-Holstein Netz GmbH, Baden-Baden, Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz."
     ]
    },
    "rows": [
@@ -372,19 +373,21 @@
      "ap": 8.41,
      "et": 8.09,
      "dt": 13.74,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://a.storyblok.com/f/307935/x/a192bdfc3e/nne_strom_2027_preisblatt_vorlaufig.pdf\n(»Netznutzungsentgelt ohne registrierende Lastgangmessung (SLP)«, PDF-S. 1)",
-     "q_msb": "ET/DT: wie Spalte I, »Jahresentgelte MSB für Kunden ohne Leistungsmessung«, PDF-S. 2",
+     "q_msb": "ET/DT: wie Spalte I, »Jahresentgelte MSB für Kunden ohne Leistungsmessung«, PDF-S. 2\nmME: https://www.badenovanetze.de/api/files/f/307935/x/bb8891e1b7/badenovanetze-preisblatt-gmsb-2026.pdf (Preisblatt gMSB gültig ab 01.01.2026, Stand 12.09.2025, unbefristet, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "GP/AP Haushalt/Kleingewerbe Niederspannung. ET: Eintarifzähler, DT: Mehrtarifzähler (≥2), jeweils inkl. jährlicher Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
-     "flags": [
+     "hinweis": "GP/AP Haushalt/Kleingewerbe Niederspannung. ET: Eintarifzähler, DT: Mehrtarifzähler (≥2), jeweils inkl. jährlicher Messung. mME 21,01 € netto / 25,00 € brutto aus dem unbefristeten gMSB-Preisblatt ab 01.01.2026 (umrandet).",
+     "flags": [],
+     "info": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
+     "geaendert": [
+      "mme"
+     ],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://badenovanetze.de"
     },
@@ -504,19 +507,19 @@
      "ap": 9.51,
      "et": 10.37,
      "dt": 12.37,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://www.gipsprojekt.de/featureGips/SW-Emden/EnwgTool/Stromnetz/Netzzugang__Entgelte/Preisblaetter_Lieferantenvertrag/Preisblatt-Strom-ab-20270101-vorlaeufig.pdf\n(»Kleinkundengruppe (SLP NS)«, PDF-S. 1)",
-     "q_msb": "ET/DT: wie Spalte I, »Kunden ohne Leistungsmessung, MSB inkl. jährlicher Messung«, PDF-S. 2",
+     "q_msb": "ET/DT: wie Spalte I, »Kunden ohne Leistungsmessung, MSB inkl. jährlicher Messung«, PDF-S. 2\nmME: https://www.gipsprojekt.de/featureGips/SW-Emden/EnWGTool/Messstellen/Grundzustaendiger_Messstellenbetrieb/Preisblatt-Digitales-Messwesen-2026-SWE-AN.pdf (Preisblatt Digitale Messtechnik 2026–2028, Spalte 2027, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Vorläufig. GP/AP Haushalt/Kleingewerbe ohne Bedarfsartendifferenzierung. ET: Eintarifzähler, DT: Zweitarifzähler. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
-     "flags": [
+     "hinweis": "Vorläufig. GP/AP Haushalt/Kleingewerbe ohne Bedarfsartendifferenzierung. ET: Eintarifzähler, DT: Zweitarifzähler. mME 21,01 € netto / 25,00 € brutto laut Preisblatt mit eigener Spalte 2027.",
+     "flags": [],
+     "info": [],
+     "geaendert": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://stadtwerke-emden.de/netz/veroeffentlichungspflichten/stromnetz/netzzugang-entgelte"
     },
@@ -572,19 +575,21 @@
      "ap": 9.6,
      "et": 9.0,
      "dt": 18.0,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://www.swtro.de/wp-content/uploads/2026/10/2027_PB_aggregiert_StromNN-vorlaeufig-15.10.26.pdf\n(Abschnitt 2 »Preise für Kunden ohne Leistungsmessung«, PDF-S. 2)",
-     "q_msb": "ET/DT: wie Spalte I, NSP-Zähler ohne Lastgangzählung, jährliche Messung, PDF-S. 4",
+     "q_msb": "ET/DT: wie Spalte I, NSP-Zähler ohne Lastgangzählung, jährliche Messung, PDF-S. 4\nmME: https://www.swtro.de/wp-content/uploads/2026/10/2026_PB_Messstellenbetrieb_Anschlussnutzer.pdf (Preisblatt Messstellenbetrieb 2026, Abschnitt 2, unbefristet)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Stand 15.10.2026. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
-     "flags": [
+     "hinweis": "Stand 15.10.2026. mME 21,01 € netto / 25,00 € brutto aus dem Preisblatt Messstellenbetrieb 2026 – noch kein eigenes Blatt 2027 (umrandet).",
+     "flags": [],
+     "info": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
+     "geaendert": [
+      "mme"
+     ],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://www.swtro.de"
     },
@@ -596,19 +601,19 @@
      "ap": 6.12,
      "et": 4.92,
      "dt": 11.72,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://www.swe-netz.de/pb/site/netz/get/documents_E-1791480046/netz/documents/stromnetz/netzentgelte_strom/ab_2027/Strom_Preisblatt_2027_vorlaeufig.pdf\n(»Entnahme ohne Leistungsmessung«, Niederspannung, PDF-S. 4)",
-     "q_msb": "ET/DT: wie Spalte I, Messstellenbetrieb ohne Lastgangzählung, jährliche Messung, PDF-S. 6",
+     "q_msb": "ET/DT: wie Spalte I, Messstellenbetrieb ohne Lastgangzählung, jährliche Messung, PDF-S. 6\nmME: https://www.swe-netz.de/pb/site/netz/get/documents_E-256865503/netz/documents/strom_und_gas/msb/Preisblatt_iMSB_ab%2001.01.2027.pdf (Preisblatt iMSB gültig ab 01.01.2027, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Stand 15.10.2026. ET: Eintarifzähler (keine mME), DT: Zweitarifzähler, jährliche Messung. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
-     "flags": [
+     "hinweis": "Stand 15.10.2026. ET: Eintarifzähler (keine mME), DT: Zweitarifzähler, jährliche Messung. mME 21,01 € netto / 25,00 € brutto laut gMSB-Preisblatt gültig ab 01.01.2027.",
+     "flags": [],
+     "info": [],
+     "geaendert": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://www.swe-netz.de/pb/netz/startseite/netzzugang/netzentgelte_Strom"
     },
@@ -748,19 +753,21 @@
      "ap": 8.69,
      "et": 13.17,
      "dt": 24.59,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://www.netzservice-swka.de/netze-wAssets/docs/downloads/vorlaeufige-preisblaetter-strom-2027.pdf\n(1.3 »SLP-Entnahmestellen«, PDF-S. 4)",
-     "q_msb": "ET/DT: wie Spalte I, 2.1.2 »Messstellenbetrieb SLP«, jährlich, PDF-S. 7",
+     "q_msb": "ET/DT: wie Spalte I, 2.1.2 »Messstellenbetrieb SLP«, jährlich, PDF-S. 7\nmME: https://www.netzservice-swka.de/netze-wAssets/docs/downloads/preisblatt-messpreise.pdf (Preisblatt Messpreise, Datei 04.05.2026, „voraussichtlich drei Jahre gültig“, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Stand 30.10.2026. ET: Eintarifzähler, DT: Zweitarifzähler, jährlicher Messturnus. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt). Abweichung zur Netzbetreiber-Liste: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung).",
-     "flags": [
+     "hinweis": "Stand 30.10.2026. ET: Eintarifzähler, DT: Zweitarifzähler, jährlicher Messturnus. mME: Blatt nennt nur brutto 25,00 € (Anschlussnutzer) → 21,01 € netto (÷ 1,19); Preisblatt von 2026, laut Blatt voraussichtlich drei Jahre gültig (umrandet). Abweichung zur Netzbetreiber-Liste: DT: Liste 15,40 → Preisblatt 24,59 € (15,40 € ist der Eintarifpreis bei halbjährlicher Messung).",
+     "flags": [],
+     "info": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
+     "geaendert": [
+      "mme"
+     ],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://www.netzservice-swka.de"
     },
@@ -794,19 +801,21 @@
      "ap": 7.49,
      "et": 12.84,
      "dt": 26.06,
-     "mme": null,
+     "mme": 21.01,
      "q_nne": "https://www.kwmk-netz.de/fileadmin/user_upload/Netzbetrieb/Marktpartner/Stromlieferanten/Netzentgelte/preisblatt_strom_2027-kw_main-kinzig-vorlaeufig.pdf\n(Preisblatt 2 »Kunden ohne Leistungsmessung«, Kleinkunden, PDF-S. 1)",
-     "q_msb": "ET/DT: wie Spalte I, Preisblatt 6 »Messstellenbetrieb ohne registrierende Leistungsmessung«",
+     "q_msb": "ET/DT: wie Spalte I, Preisblatt 6 »Messstellenbetrieb ohne registrierende Leistungsmessung«\nmME: https://msbg.kwmk-netz.de/fileadmin/user_upload/Messstellenbetrieb/20250325_preiseblatt_gmsb_04_2025.pdf (Preisblatt 1, Spalte „gültig ab 01.07.2025“, unbefristet, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Stand 15.10.2026. ET: Eintarif, DT: Zweitarif. mME: Preisblatt des grundzuständigen Messstellenbetreibers noch nicht gefunden – Wert offen (nicht geschätzt).",
-     "flags": [
+     "hinweis": "Stand 15.10.2026. ET: Eintarif, DT: Zweitarif. mME 21,01 € netto / 25,00 € brutto aus dem unbefristeten gMSB-Preisblatt ab 01.07.2025 (umrandet).",
+     "flags": [],
+     "info": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
+     "geaendert": [
+      "mme"
+     ],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 21,01 €."
      },
      "seite": "https://www.kwmk-netz.de/marktpartner/stromlieferanten/netzentgelte"
     },
@@ -1084,19 +1093,23 @@
      "ap": 5.94,
      "et": 14.4,
      "dt": 30.0,
-     "mme": null,
+     "mme": 16.81,
      "q_nne": "https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/2027/nenu_hb_104_120_preisblatt_1_strom_netznutzung_2027_web.pdf\n(1.2 »Marktlokationen mit Standardlastprofil«, PDF-S. 1)",
-     "q_msb": "ET/DT: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/2027/nenu_hb_105_119_preisblatt_2_strom_messstellenbetrieb_entnahme_2027_web.pdf (Abschnitt 2 SLP, S. 1)",
+     "q_msb": "ET/DT: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/2027/nenu_hb_105_119_preisblatt_2_strom_messstellenbetrieb_entnahme_2027_web.pdf (Abschnitt 2 SLP, S. 1)\nmME: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/messstellenbetrieb/messstellenbetrieb-preise-2024/nenu_hb_111_105_preisblatt_mme_web.pdf (gültig ab 01.04.2017 „bis zur nächsten Änderung“, S. 1)",
      "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
-     "hinweis": "Stand 15.10.2026, Netzgebiet Bremen (Bremerhaven hat ein eigenes Preisblatt). ET: »Niederspannung 1-Tarif, Standard« 14,40 €, DT: »Niederspannung Mehrtarif« 30,00 €. Das iMS-Preisblatt nennt keinen eigenen mME-Preis – mME offen.",
+     "hinweis": "Stand 15.10.2026, Netzgebiet Bremen (Bremerhaven hat ein eigenes Preisblatt). ET: »Niederspannung 1-Tarif, Standard« 14,40 €, DT: »Niederspannung Mehrtarif« 30,00 €. mME 16,81 € netto / 20,00 € brutto laut einzigem veröffentlichten mME-Preisblatt (gültig ab 01.04.2017 bis zur nächsten Änderung). FRAGLICH: Die gesetzliche Preisobergrenze liegt seit 2026 bei 25 € brutto – ein neueres Blatt ist nicht veröffentlicht (gelb).",
      "flags": [
       "mme"
      ],
-     "info": [],
-     "geaendert": [],
+     "info": [
+      "mme"
+     ],
+     "geaendert": [
+      "mme"
+     ],
      "update": {
       "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "text": "mME ergänzt: 16,81 €."
      },
      "seite": "https://www.wesernetz.de/fuer-partner/energielieferanten/stromnetz/entgelte-hb-bhv"
     },
