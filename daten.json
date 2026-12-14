@@ -1,16 +1,15 @@
 {
- "aktualisiert": "2026-12-07T13:00:00Z",
+ "aktualisiert": "2026-12-14T06:00:00Z",
  "jahre": {
   "2027": {
    "meta": {
-    "geprueft": "2026-12-07T06:00:00Z",
-    "geprueft_text": "07.12.2026",
+    "geprueft": "2026-12-14T06:00:00Z",
+    "geprueft_text": "14.12.2026",
     "aenderungen": [
-     "Preisänderung 07.12.2026: Netze Hechingen – Arbeitspreis 7,93 → 8,43 ct/kWh (vorläufiges Preisblatt am 30.11.2026 neu hochgeladen).",
-     "Alle übrigen Preisblätter erneut geladen – keine Änderungen, noch keine endgültigen Blätter.",
+     "Wochenprüfung 14.12.2026: keine Preisänderungen.",
+     "Endgültige Preisblätter 2027: Netze BW (Version 1.2, 11.12.2026) und wesernetz Bremen – Werte identisch mit den vorläufigen Blättern.",
      "Abweichungen zur Netzbetreiber-Liste: Energienetze Mittelrhein (GP, DT), Karlsruhe (DT), Regionalwerk Bodensee (Listenwerte gehören zu Stadtwerke Rendsburg), Hechingen (AP).",
-     "Noch offen (gelb, Websites blockieren automatische Abrufe): Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz.",
-     "mME nachrecherchiert (07.12.2026): Badenova, Karlsruhe, Main-Kinzig, EnTro, Emden, Erfurt ergänzt (21,01 €); Wesernetz 16,81 € (Blatt von 2017, fraglich).",
+     "Noch offen (gelb, Websites blockieren automatische Abrufe per Cloudflare): Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz.",
      "mME noch offen bei: Schleswig-Holstein Netz GmbH, Baden-Baden, Bayernwerke, E.DIS, Hamburg Stromnetz, Pullach, Westnetz."
     ]
    },
@@ -24,15 +23,15 @@
      "et": 10.69,
      "dt": 20.88,
      "mme": 21.01,
-     "q_nne": "https://assets.cdn.netze-bw.de/xytfb1vrn7of/7n2uyuVHCiQYxVweEU4nhE/a8227175b44afc1384beb9c3a535483b/vorlaeufige-netzentgelte-strom-2027-stand-20261026.pdf\n(Preisblatt 2, Seite 2/14 = PDF-S. 4)",
-     "q_msb": "ET/DT: wie Spalte I, Preisblatt 5, Seite 8/14 (PDF-S. 10)\nmME: https://assets.cdn.netze-bw.de/xytfb1vrn7of/38mhEjtGLqRKVIig7qJav/193173bfb35cd5105d71c91be180b71c/preise-fuer-smart-meter-und-moderne-messeinrichtungen-messpreise-gueltig-ab-januar-2026.pdf (Ziff. 1.1)",
-     "stand": "Vorläufig · Version 1.1, Stand 26.10.2026 (ersetzt V1.0 vom 06.10.2026) · gültig ab 01.01.2027\nmME-Preisblatt: Version 2.4, gültig ab Januar 2026 (unbefristet)",
+     "q_nne": "https://assets.cdn.netze-bw.de/xytfb1vrn7of/7n2uyuVHCiQYxVweEU4nhE/a3578c1e11b061ed49b50cca39f69d19/netzentgelte-strom-2027.pdf (Endgültige Preise, Preisblatt 2 »Entnahmestelle ohne registrierende Lastgangmessung«, PDF-S. 4)",
+     "q_msb": "ET/DT: wie Spalte I, Preisblatt 5 (PDF-S. 10)\nmME: https://assets.cdn.netze-bw.de/xytfb1vrn7of/38mhEjtGLqRKVIig7qJav/193173bfb35cd5105d71c91be180b71c/preise-fuer-smart-meter-und-moderne-messeinrichtungen-messpreise-gueltig-ab-januar-2026.pdf (Ziff. 1.1)",
+     "stand": "Endgültig · Version 1.2, Stand 11.12.2026 · gültig ab 01.01.2027\nmME-Preisblatt: Version 2.4, gültig ab Januar 2026 (unbefristet)",
      "hinweis": "GP/AP: »Entnahmestelle ohne registrierende Lastgangmessung«. ET/DT: jährliche Messung, inkl. Messung; Tarifschaltung (14,54 €) nicht im DT enthalten. mME: 21,01 € netto / 25,00 € brutto; Preisblatt »gültig ab Januar 2026« ohne Enddatum, auf der Veröffentlichungsseite (Stand 22.10.2026) kein Nachfolger für 2027 – gilt damit 2027 fort. Das 2027-Netzpreisblatt verweist für mME ausdrücklich auf diese separaten Preise. Update 11.11.2026: Version 1.1 ergänzt nur die § 19-Aufschläge; GP/AP/ET/DT unverändert.",
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Geprüft, keine Änderung."
+      "datum": "14.12.2026",
+      "text": "Endgültiges Preisblatt 2027 veröffentlicht (Version 1.2, 11.12.2026) – GP, AP, ET, DT unverändert."
      },
      "info": [
       "mme"
@@ -55,7 +54,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -77,7 +76,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -101,7 +100,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -125,7 +124,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -149,7 +148,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -173,7 +172,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -195,7 +194,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -217,7 +216,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -243,7 +242,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [],
@@ -265,7 +264,7 @@
      "flags": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "info": [
@@ -290,7 +289,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stwan.de"
@@ -314,7 +313,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.arnstadt-netz.de"
@@ -336,7 +335,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://stwkiss.de/netze/netzanschluss-und-planauskunft/"
@@ -360,7 +359,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-baden-baden.de"
@@ -382,12 +381,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://badenovanetze.de"
     },
@@ -403,7 +400,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 07.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 14.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -416,8 +413,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
+      "datum": "14.12.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe (Cloudflare) – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -440,7 +437,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stromnetz.berlin"
@@ -464,7 +461,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.bew-netze.de"
@@ -481,7 +478,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 07.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 14.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -494,8 +491,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
+      "datum": "14.12.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe (Cloudflare) – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -514,12 +511,10 @@
      "hinweis": "Vorläufig. GP/AP Haushalt/Kleingewerbe ohne Bedarfsartendifferenzierung. ET: Eintarifzähler, DT: Zweitarifzähler. mME 21,01 € netto / 25,00 € brutto laut Preisblatt mit eigener Spalte 2027.",
      "flags": [],
      "info": [],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://stadtwerke-emden.de/netz/veroeffentlichungspflichten/stromnetz/netzzugang-entgelte"
     },
@@ -540,7 +535,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://netz.swe-emmendingen.de"
@@ -562,7 +557,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.energienetze-mittelrhein.de/stromnetz/netzzugang-und-netzentgelte"
@@ -584,12 +579,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtro.de"
     },
@@ -608,12 +601,10 @@
      "hinweis": "Stand 15.10.2026. ET: Eintarifzähler (keine mME), DT: Zweitarifzähler, jährliche Messung. mME 21,01 € netto / 25,00 € brutto laut gMSB-Preisblatt gültig ab 01.01.2027.",
      "flags": [],
      "info": [],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swe-netz.de/pb/netz/startseite/netzzugang/netzentgelte_Strom"
     },
@@ -636,7 +627,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-fellbach.de/de/Kopfnavigation/Netze1/Stromnetz/Netzzugang-Entgelte/"
@@ -660,7 +651,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-gengenbach.de"
@@ -684,7 +675,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.gothaer-stadtwerke-netz.de"
@@ -701,7 +692,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 07.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 14.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -714,8 +705,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
+      "datum": "14.12.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe (Cloudflare) – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -736,12 +727,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "ap"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Preisblatt neu hochgeladen (30.11.2026): AP 7,93 → 8,43 ct (brutto 10,03 ct). Liste 7,93 → Preisblatt 8,43. GP, ET, DT, mME unverändert."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netze-hechingen.de/stromanschluss/netznutzung/"
     },
@@ -762,12 +751,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.netzservice-swka.de"
     },
@@ -788,7 +775,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ewk-gmbh.de/netze/stromnetz/netznutzung-entgelte/"
@@ -810,12 +797,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 21,01 €."
+      "datum": "14.12.2026",
+      "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.kwmk-netz.de/marktpartner/stromlieferanten/netzentgelte"
     },
@@ -838,7 +823,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.mvv-netze.de"
@@ -860,7 +845,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://osthessennetz.de"
@@ -877,7 +862,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 07.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 14.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -890,8 +875,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
+      "datum": "14.12.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe (Cloudflare) – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -914,7 +899,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rw-bodensee.de"
@@ -938,7 +923,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.rendsburgernetz-sh.de/netzsparte/strom/veroeffentlichungspflichten"
@@ -962,7 +947,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerke-sigmaringen.de/de/Kopfnavigation/Netze/Stromnetz1/Netzzugang-Entgelte/"
@@ -986,7 +971,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.svs-energie.de"
@@ -1010,7 +995,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.stadtwerk-am-see.de/de/Netz1/Stromnetz/Netzzugang-Entgelte/"
@@ -1034,7 +1019,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.swtue.de"
@@ -1056,7 +1041,7 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ew-netze.de"
@@ -1080,7 +1065,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.ulm-netze.de"
@@ -1094,9 +1079,9 @@
      "et": 14.4,
      "dt": 30.0,
      "mme": 16.81,
-     "q_nne": "https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/2027/nenu_hb_104_120_preisblatt_1_strom_netznutzung_2027_web.pdf\n(1.2 »Marktlokationen mit Standardlastprofil«, PDF-S. 1)",
-     "q_msb": "ET/DT: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/2027/nenu_hb_105_119_preisblatt_2_strom_messstellenbetrieb_entnahme_2027_web.pdf (Abschnitt 2 SLP, S. 1)\nmME: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/messstellenbetrieb/messstellenbetrieb-preise-2024/nenu_hb_111_105_preisblatt_mme_web.pdf (gültig ab 01.04.2017 „bis zur nächsten Änderung“, S. 1)",
-     "stand": "Vorläufig · gültig ab 01.01.2027 (Veröffentlichung Oktober 2026)",
+     "q_nne": "https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/nenu_hb_104_121_preisblatt_1_strom_netznutzung_2027_web.pdf\n(Preisblatt 1, 1.2 »Marktlokationen mit Standardlastprofil«, PDF-S. 1)",
+     "q_msb": "ET/DT: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/stromnetz/stromentgelte/hb/nenu_hb_105_120_preisblatt_2_strom_messstellenbetrieb_entnahme_2027_web.pdf (Abschnitt 2 SLP, S. 1)\nmME: https://www.wesernetz.de/-/media/wesernetz/downloads-aktuell/fuer-partner/energielieferanten/messstellenbetrieb/messstellenbetrieb-preise-2024/nenu_hb_111_105_preisblatt_mme_web.pdf (gültig ab 01.04.2017 „bis zur nächsten Änderung“, S. 1)",
+     "stand": "Endgültig (Preisblatt ohne Vorläufigkeitsvermerk, Datei vom 24.11.2026) · gültig 01.01.–31.12.2027",
      "hinweis": "Stand 15.10.2026, Netzgebiet Bremen (Bremerhaven hat ein eigenes Preisblatt). ET: »Niederspannung 1-Tarif, Standard« 14,40 €, DT: »Niederspannung Mehrtarif« 30,00 €. mME 16,81 € netto / 20,00 € brutto laut einzigem veröffentlichten mME-Preisblatt (gültig ab 01.04.2017 bis zur nächsten Änderung). FRAGLICH: Die gesetzliche Preisobergrenze liegt seit 2026 bei 25 € brutto – ein neueres Blatt ist nicht veröffentlicht (gelb).",
      "flags": [
       "mme"
@@ -1104,12 +1089,10 @@
      "info": [
       "mme"
      ],
-     "geaendert": [
-      "mme"
-     ],
+     "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "mME ergänzt: 16,81 €."
+      "datum": "14.12.2026",
+      "text": "Endgültige Preisblätter 1 und 2 für 2027 veröffentlicht – GP, AP, ET, DT unverändert. mME weiterhin fraglich (Blatt von 2017)."
      },
      "seite": "https://www.wesernetz.de/fuer-partner/energielieferanten/stromnetz/entgelte-hb-bhv"
     },
@@ -1125,7 +1108,7 @@
      "q_nne": "Noch kein offizielles Preisblatt hinterlegt",
      "q_msb": "",
      "stand": "Aus Ihrer Netzbetreiber-Liste (12.11.2026) · offizielles Preisblatt 2027 noch nicht gefunden",
-     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 07.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
+     "hinweis": "Werte stammen aus Ihrer Liste „Netzbetreiber_Liste.xlsx“ und sind noch NICHT gegen ein offizielles Preisblatt geprüft (gelb). Recherche 14.12.2026: Website blockiert automatische Abrufe (403/500) – bitte Preisblatt bereitstellen.",
      "flags": [
       "gp",
       "ap",
@@ -1138,8 +1121,8 @@
      "info": [],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
-      "text": "Website blockiert weiterhin automatische Abrufe – Listenwerte ungeprüft."
+      "datum": "14.12.2026",
+      "text": "Website blockiert weiterhin automatische Abrufe (Cloudflare) – Listenwerte ungeprüft."
      },
      "seite": ""
     },
@@ -1162,7 +1145,7 @@
      ],
      "geaendert": [],
      "update": {
-      "datum": "07.12.2026",
+      "datum": "14.12.2026",
       "text": "Geprüft, keine Änderung."
      },
      "seite": "https://www.sw-netz.de"
